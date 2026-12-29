@@ -152,7 +152,7 @@ jobs:
         sed -i "s/COMMENT_ID/${MY_COMMENT_ID}/" processed_format_patch.txt
 
     - name: Update comment
-      uses: peter-evans/create-or-update-comment@v5
+      uses: peter-evans/create-or-update-comment@v5.0.1
       with:
         comment-id: ${{ steps.comment.outputs.comment-id }}
         issue-number: ${{ steps.pr.outputs.number }}
